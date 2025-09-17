@@ -1,0 +1,661 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@200;300;400;500&family=Poppins:ital,wght@0,200;0,300;0,400;1,400&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+body{
+    background-color: aliceblue;
+}
+
+/* Navi-Flipkart */
+.nav {
+    width: 100%;
+    height: 10vh;
+    background: linear-gradient(to left, blue, white);
+}
+
+.navrap {
+    width: 80%;
+    /* height: 10vh;
+    background: linear-gradient(to left, grey , black);*/
+    margin: auto;
+}
+
+.flogo {
+    position: absolute;
+}
+
+.flogo img {
+    height: 6vh;
+    width: 180px;
+    margin-top: 12px;
+}
+
+.flogo span {
+    font-size: 15px;
+    font-weight: 700;
+    color: ghostwhite;
+}
+
+.menu-nav {
+    float: right;
+}
+
+.menu-nav ul {
+    margin-top: 20px;
+}
+
+.menu-nav ul li {
+    display: inline;
+}
+
+.menu-nav ul li a {
+    text-decoration: none;
+    color: white;
+    font-size: 20px;
+    padding-left: 20px;
+    padding-right: 60px;
+}
+.menu-nav ul li span{
+    padding-left:5px ;
+}
+
+.menu-nav ul li input {
+    width: 300px;
+    padding-top: 8px;
+    padding-left: 10px;
+    padding-bottom: 8px;
+    border-radius: 10px;
+    border: none;
+    font-size: 15px;
+    /* background-color: lightblue; */
+}
+
+.menu-nav ul li input::placeholder {
+    color: black;
+    font-weight: 500;
+}
+
+/* Category Flipkart */
+.cat {
+    width: 100%;
+    height: 15vh;
+    margin-top: 10px;
+    background: linear-gradient(to right, lightblue, skyblue);
+}
+
+.catrap {
+    width: 80%;
+    height: 15vh;
+    margin: auto;
+}
+
+.menu-cat ul li {
+    display: inline;
+}
+
+.menu-cat ul li img {
+    height: 7vh;
+    padding-left: 15px;
+    padding-right: 15px;
+    margin-top: 25px;
+}
+.menu-cat ul li span{
+    font-size: 15px;
+}
+
+.menu-cat ul li {
+    font-size: 15px;
+
+}
+
+/* .menu-cat .list img{
+    height: 10vh;
+}
+.menu-cat .list span{
+    margin-top: 20px;
+} */
+
+/* Banner Flipkart */
+.ban {
+    width: 100%;
+    height: 75vh;
+    margin-top: 10px;
+    background-image: url("bbd-2.png");
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+.banrap {
+    width: 100%;
+    height: 75vh;
+    background-color: rgba(0, 0, 0, 0.3);
+}
+
+.banrap1 {
+    width: 30%;
+    margin: auto;
+    text-align: center;
+    padding-top: 20px;
+}
+
+.banrap1 h1 {
+    background: #D6D6D6;
+    background: linear-gradient(to right, #D6D6D6 0%, #E6E1E4 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-family: "Montserrat", sans-serif;
+    font-size: 85px;
+    margin-top: 55px;
+    margin-left: 10px;
+    /* border: 3px solid skyblue;
+    border-radius: 20px; */
+    /* background-color: rgba(0, 0, 0, 0.3); */
+}
+.banrap1 h1:hover{
+    border: 7px double turquoise;
+    border-radius: 20px;
+    /* transition: .1s ease-in-out; */
+}
+/* .banrap1 p{
+    font-size: 22px;
+    font-family: "Montserrat", sans-serif;
+    font-weight: 500;
+    color: #fff;
+} */
+
+/* Middle Part */
+.mid{
+    width: 100%;
+    height: 45vh;
+    margin-top: 10px;
+    background: linear-gradient(to right, wheat,grey);
+    padding-bottom: 10px;    
+}
+.mid h1{
+    text-align: center;
+    text-transform: uppercase;
+    font-family: "Montserrat", sans-serif;
+    font-size: 25px;
+    padding-top: 30px;
+}
+
+.midrap{
+    width: 80%;
+    margin: auto;
+    padding-top: 30px;
+    display: grid;
+    grid-template-columns: 20% 20% 20% 20% 20%;
+    grid-column-gap: 20px;
+    grid-row-gap: 20px;
+}
+.box1{
+    border: 2px solid grey;
+    border-radius: 20px;
+    background-color: rgba(0, 0, 0, 0.3);
+    overflow: hidden; 
+}
+.box1 img{
+    height: 25vh;
+    width: 240px;
+    transition: transform .5s ease;
+}
+.box1 img:hover{
+    transform: scale(1.2);
+}
+.box1 span{
+    text-align: justify;
+    color: aliceblue;
+    font-weight: 600;
+    padding: 10px;
+}
+
+.middle{
+    width: 99.5%;
+    height: 90vh;
+    /* background-color: blue; */
+    display: grid;
+    grid-template-columns: 35% 35% 35% 35%;
+}
+.mid1{
+    width: 87%;
+    height: 85vh;
+    margin-top: 10px;
+    background: linear-gradient(to right, wheat,grey);
+    padding-bottom: 10px;    
+}
+.mid1 h1{
+    text-align: center;
+    text-transform: uppercase;
+    font-family: "Montserrat", sans-serif;
+    font-size: 25px;
+    padding-top: 30px;
+}
+
+
+ /* middle part (midrap 1)  */
+.midrap1{
+    width: 85%;
+    margin: auto;
+    padding-top: 30px;
+    display: grid;
+    grid-template-columns: auto auto;
+    grid-column-gap: 20px;
+    grid-row-gap: 20px;
+}
+
+ /* middle part (midrap 2) */
+.midrap2{
+    width: 85%;
+    margin: auto;
+    padding-top: 30px;
+    display: grid;
+    grid-template-columns: auto auto;
+    grid-column-gap: 20px;
+    grid-row-gap: 20px;
+}
+.box2{
+    border: 2px solid grey;
+    border-radius: 20px;
+    background-color: rgba(0, 0, 0, 0.3);
+    overflow: hidden; 
+}
+.box2 img{
+    height: 25vh;
+    width: 190px;
+    transition: transform .5s ease;
+}
+.box2 img:hover{
+    transform: scale(1.2);
+}
+.box2 span{
+    text-align: justify;
+    color: aliceblue;
+    font-weight: 600;
+    padding: 10px;
+}
+
+/* fiveth row1 */
+.middle1{
+    width: 100%;
+    height: 90vh;
+    /* background-color: blue; */
+    display: grid;
+    grid-template-columns: 35% 35% 35%;
+    
+}
+.mid2{
+    width: 86%;
+    height: 100vh;
+    margin-top: 10px;
+    background: linear-gradient(to right, wheat,grey);
+    padding-bottom: 10px;    
+}
+.mid2 h1{
+    text-align: center;
+    text-transform: uppercase;
+    font-family: "Montserrat", sans-serif;
+    font-size: 25px;
+    padding-top: 30px;
+}
+
+/* middle part (midrap 3)  */
+.midrap3{
+    width: 80%;
+    height: 38vh;
+    margin: auto;
+    padding-top: 50px;
+    display: grid;
+    grid-template-columns: auto auto;
+    grid-column-gap: 20px;
+    grid-row-gap: 20px;
+}
+
+ /* middle part (midrap 4) */
+.midrap4{
+    width: 80%;
+    margin: auto;
+    padding-top: 50px;
+    display: grid;
+    grid-template-columns: auto auto;
+    grid-column-gap: 20px;
+    grid-row-gap: 20px;
+}
+.box3{
+    border: 2px solid grey;
+    border-radius: 20px;
+    background-color: rgba(0, 0, 0, 0.3);
+    overflow: hidden; 
+}
+.box3 img{
+    height: 25vh;
+    width: 190px;
+    transition: transform .5s ease;
+}
+.box3 img:hover{
+    transform: scale(1.2);
+}
+.box3 span{
+    text-align: justify;
+    color: aliceblue;
+    font-weight: 600;
+    padding: 10px;
+}
+
+/* fiveth row2*/
+.mid3{
+    width: 100%;
+    height: 100vh;
+    margin-top: 10px;
+    /* background: linear-gradient(to right, wheat,grey); */
+    padding-bottom: 10px;    
+    /* background-image: url("sale-poster-2.jpg");
+    background-image: url("fashion-poster.jpg");
+    background-repeat: no-repeat;
+    background-size: cover; */
+}
+.mid3rap{
+    width: 80%;
+    display: grid;
+    grid-template-columns: auto au;
+}
+.content{
+    padding-top: 25%;
+    padding-left: 10%;
+}
+.content h3{
+    font-size: 40px;
+    color: lightgreen;
+    font-family: "Montserrat", sans-serif;
+}
+.content p{
+    padding-top: 20px;
+    font-size: 21px;
+    font-weight: 600;
+    font-family: "Montserrat", sans-serif;
+    color: aliceblue
+}
+.content button{
+    margin-top: 30px;
+    width: 25%;
+    font-size: 20px;
+    font-weight: 600;
+    background-color: olivedrab;
+    border: none;
+    border-radius: 10px;
+    padding: 8px;
+}
+.content button a{
+    text-decoration: none;
+    color: aliceblue;
+    letter-spacing: 1px;
+    word-spacing: 2px;
+}
+
+/* fiveth row3 */
+.middle2{
+    margin-top: 40px;
+    width: 100%;
+    height: 90vh;
+    /* background-color: blue; */
+    display: grid;
+    grid-template-columns: 35% 35% 35%;
+}
+.mid4{
+    width: 86%;
+    height: 100vh;
+    margin-top: 70px;
+    background: linear-gradient(to right, wheat,grey);
+    padding-bottom: 10px;    
+}
+.mid4 h1{
+    text-align: center;
+    text-transform: uppercase;
+    font-family: "Montserrat", sans-serif;
+    font-size: 25px;
+    padding-top: 30px;
+}
+
+/* middle part (midrap 3)  */
+.midrap4{
+    width: 82%;
+    height: 45vh;
+    margin: auto;
+    /* padding-top: 30px; */
+    display: grid;
+    grid-template-columns: auto auto;
+    /* grid-column-gap: 15px; */
+    /* grid-row-gap: 20px; */
+}
+
+ /* middle part (midrap 4) */
+.midrap5{
+    width: 80%;
+    margin: auto;
+    padding-top: 30px;
+    display: grid;
+    grid-template-columns: auto auto;
+    grid-column-gap: 30px;
+    /* grid-row-gap: 20px; */
+}
+.box4{
+    border: 2px solid grey;
+    border-radius: 20px;
+    background-color: rgba(0, 0, 0, 0.3);
+    overflow: hidden; 
+}
+.box4 img{
+    height: 26vh;
+    width: 175px;
+    transition: transform .5s ease;
+}
+.box4 img:hover{
+    transform: scale(1.2);
+}
+.box4 span{
+    text-align: justify;
+    color: aliceblue;
+    font-weight: 600;
+    padding: 10px;
+}
+
+/* fiveth row4*/
+.mid5{
+    width: 85%;
+    height: 90vh;
+    margin-top: 70px;
+    /* background: linear-gradient(to right, wheat,grey); */
+    padding-bottom: 10px;    
+}
+.mid5 img{
+    height: 26vh;
+    width: 160px;
+}
+/* .mid5 img{
+    height: 26vh;
+    width: 160px;
+    background-color: rgba(0, 0, 0, 0.3);
+} */
+.content{
+    padding-top: 5%;
+    padding-left: 10%;
+}
+.content h3{
+    font-size: 40px;
+    color: lightgreen;
+    font-family: "Montserrat", sans-serif;
+}
+.content p{
+    padding-top: 20px;
+    font-size: 21px;
+    font-weight: 600;
+    font-family: "Montserrat", sans-serif;
+    color: aliceblue
+}
+.content button{
+    margin-top: 30px;
+    width: 29%;
+    font-size: 20px;
+    font-weight: 600;
+    background-color: olivedrab;
+    border: none;
+    border-radius: 10px;
+    padding: 8px;
+}
+.content button a{
+    text-decoration: none;
+    color: aliceblue;
+    letter-spacing: 1px;
+    word-spacing: 2px;
+}
+
+/* footer portion */
+.foot{
+    height: 50vh;
+    width: 100%;
+    /* background: rgb(2,1,20);
+    background: linear-gradient(90deg, rgba(2,1,20,1) 0%, rgba(89,89,91,1) 35%, rgba(77,84,85,1) 100%); */
+    background-color: #212121;
+    color: gray;
+    margin-top: 165px;
+}
+.footrap{
+    width: 80%;
+    height: 50vh;
+    padding: 10px;
+    display: grid;
+    grid-template-columns: 15% 15% 15% 20% 20% 20%;
+    grid-column-gap: 50px;
+}
+.about{
+    /* background-color: red; */
+}
+.about h4{
+    margin-left: 20px;
+    margin-top: 30px;
+    margin-bottom: 20px;
+}
+.about .menu ul li{
+    margin-left: 20px;
+    list-style: none;
+    margin-bottom: 10px;
+    font-weight: 500;
+}
+.about .menu ul li:hover{
+    text-decoration: underline;
+    color: white;
+}
+.about .menu ul li a{
+    text-decoration: none;
+    color: white;
+}
+.help{
+    /* background-color: green; */
+}
+.help h4{
+    margin-left: 20px;
+    margin-top: 30px;
+    margin-bottom: 20px;
+}
+.help .menu ul li{
+    margin-left: 20px;
+    list-style: none;
+    margin-bottom: 10px;
+    font-weight: 500;
+}
+.help .menu ul li:hover{
+    text-decoration: underline;
+    color: white;
+}
+.help .menu ul li a{
+    text-decoration: none;
+    color: white;
+}
+.consumerpolicy{
+    /* background-color: blue; */
+}
+.consumerpolicy h4{
+    margin-left: 20px;
+    margin-top: 30px;
+    margin-bottom: 20px;
+}
+.consumerpolicy .menu ul li{
+    margin-left: 20px;
+    list-style: none;
+    margin-bottom: 10px;
+    font-weight: 500;
+}
+.consumerpolicy .menu ul li:hover{
+    text-decoration: underline;
+    color: white;
+}
+.consumerpolicy .menu ul li a{
+    text-decoration: none;
+    color: white;
+}
+.social{
+    /* background-color: brown; */
+    /* background-color: red; */
+}
+.social h4{
+    margin-left: 20px;
+    margin-top: 30px;
+    margin-bottom: 20px;
+}
+.social .menu ul li{
+    margin-left: 20px;
+    list-style: none;
+    margin-bottom: 10px;
+    font-weight: 500;
+}
+.social .menu ul li:hover{
+    text-decoration: underline;
+    color: white;
+}
+.social .menu ul li i{
+    padding-right: 10px;
+}
+
+.social .menu ul li a{
+    text-decoration: none;
+    color: white;
+}
+ .mailus{
+    /* background-color: aqua; */
+     padding-right: 100px; 
+}
+.mailus h4{
+    margin-left: 20px;
+    margin-top: 30px;
+    margin-bottom: 20px;
+}
+.mailus .menu p{
+    margin-left: 20px;
+    list-style: none;
+    margin-bottom: 10px;
+    font-weight: 500;
+    color: white;
+}
+/*.registeredoffice{
+    /* background-color: chartreuse; */
+    /* padding-right: 100px; */
+
+.registeredoffice h4{
+    margin-left: 20px;
+    margin-top: 30px;
+    margin-bottom: 20px;
+}
+.registeredoffice .menu p{
+    margin-left: 20px;
+    /* list-style: none; */
+    margin-bottom: 10px;
+    font-weight: 500;
+    color: white;
+}
+.registeredoffice .menu a{
+    text-decoration: none;
+    color: blue;
+}

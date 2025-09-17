@@ -1,0 +1,384 @@
+/* NAVIGATION ADD */
+/* Navi-Flipkart */
+.nav {
+    width: 100%;
+    height: 10vh;
+    background: linear-gradient(to left, blue, white);
+}
+
+.navrap {
+    width: 80%;
+    /* height: 10vh;
+    background: linear-gradient(to left, grey , black);*/
+    margin: auto;
+}
+
+.flogo {
+    position: absolute;
+}
+
+.flogo img {
+    height: 6vh;
+    width: 180px;
+    margin-top: 12px;
+}
+
+.flogo span {
+    font-size: 15px;
+    font-weight: 700;
+    color: ghostwhite;
+}
+
+.menu-nav {
+    float: right;
+}
+
+.menu-nav ul {
+    margin-top: 20px;
+}
+
+.menu-nav ul li {
+    display: inline;
+}
+
+.menu-nav ul li a {
+    text-decoration: none;
+    color: white;
+    font-size: 20px;
+    padding-left: 20px;
+    padding-right: 60px;
+}
+.menu-nav ul li span{
+    padding-left:5px ;
+}
+
+.menu-nav ul li input {
+    width: 300px;
+    padding-top: 8px;
+    padding-left: 10px;
+    padding-bottom: 8px;
+    border-radius: 10px;
+    border: none;
+    font-size: 15px;
+    /* background-color: lightblue; */
+}
+
+.menu-nav ul li input::placeholder {
+    color: black;
+    font-weight: 500;
+}
+
+/* category part */
+/* Category Flipkart */
+.cat {
+    width: 100%;
+    height: 15vh;
+    margin-top: 10px;
+    background: linear-gradient(to right, lightblue, skyblue);
+}
+
+.catrap {
+    width: 80%;
+    height: 15vh;
+    margin: auto;
+}
+
+.menu-cat ul li {
+    display: inline;
+}
+
+.menu-cat ul li img {
+    height: 7vh;
+    padding-left: 15px;
+    padding-right: 15px;
+    margin-top: 25px;
+}
+.menu-cat ul li span{
+    font-size: 15px;
+}
+
+.menu-cat ul li {
+    font-size: 15px;
+
+}
+
+
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@200;300;400;500&family=Poppins:ital,wght@0,200;0,300;0,400;1,400&display=swap');
+
+*{
+    font-family: sans-serif;
+    margin: 0;
+    padding: 0;
+}
+.mban{
+    margin-top: 15px;
+}
+.brand{
+    /* margin-top: 10px; */
+}
+.brand img{
+    width: 162px
+}
+.brand img:hover{
+    -webkit-transform: scale(1.3);
+	transform: scale(1.1);
+    transition: .3s ease-in-out;
+}
+    /* border: 7px double blue;
+}
+/* banner 1 */
+.ban1{
+    /* box-shadow: 2px 2px 3px 3px grey;
+    border-radius: 20px; */
+    margin-top: 20px;
+}
+.ban1 img{
+    width: 100%;
+    height: 70vh;
+    /* border-radius: 20px; */
+}
+/* banner 2 */
+.ban2{
+    /* box-shadow: 2px 2px 3px 3px grey;
+    border-radius: 20px; */
+    margin-top: 30px;
+}
+.ban2 img{
+    width: 100%;
+    height: 55vh;
+    /* border-radius: 20px; */
+}
+/* premium deals */
+.premium{
+    margin-top: 30px;
+}
+.pdeal{
+    display: grid;
+    grid-template-columns: auto auto auto;
+}
+.pdeal img{
+    width: 25%;
+    padding-left: 40%;
+    padding-right: 20px;
+}
+.pdeal h2{
+    font-size: 35px;
+    font-weight: bold;
+    color: goldenrod;
+    text-transform: capitalize;
+    text-align: center;
+    padding-top: 50px;
+}
+.pban{
+    /* box-shadow: 2px 2px 3px 3px gray;
+    border-radius: 20px; */
+}
+.pban img{
+    width: 100%;
+    height: 75vh;
+    /* border-radius: 20px; */
+    /* border: 4px solid gray; */
+}
+.offer{
+    display: grid;
+    grid-template-columns: 31% 31% 31%;
+    grid-column-gap: 22px;
+    margin-top: 40px;
+    padding-left: 40px;
+}
+
+.offer .box1 img{
+    width: 100%;
+    height: 31vh;
+    /* border: 2px solid black; */
+    border-radius: 20px;
+    box-shadow: 3px 2px 5px 3px gray;
+    margin-bottom: 20px;
+}
+.offer .box1 img:hover{
+    border: 7px double violet;
+}
+
+.offer1{
+    display: grid;
+    grid-template-columns: 31% 31% 31%;
+    grid-column-gap: 22px;
+    margin-top: 40px;
+    padding-left: 40px;
+}
+
+.offer1 .box1 img{
+    width: 100%;
+    height: 35vh;
+    /* border: 2px solid black; */
+    border-radius: 20px;
+    box-shadow: 3px 2px 5px 3px gray;
+    margin-bottom: 20px;
+}
+.offer1 .box1 img:hover{
+    border: 7px double blue;
+}
+
+._8Qljeg{
+    /* border: 2px solid black; */
+    background-color: aliceblue;
+    padding-top: 5px;
+    font-size: 13px;
+    color: gray;
+}
+._8Qljeg ._1Vtd9D .desc a{
+    text-decoration: none;
+}
+table a{
+    text-decoration: none;
+}
+
+
+/* FOOTER ADD */
+/* footer portion */
+.foot{
+    height: 50vh;
+    width: 100%;
+    /* background: rgb(2,1,20);
+    background: linear-gradient(90deg, rgba(2,1,20,1) 0%, rgba(89,89,91,1) 35%, rgba(77,84,85,1) 100%); */
+    background-color: #212121;
+    color: gray;
+    margin-top: 155px;
+}
+.footrap{
+    width: 80%;
+    height: 50vh;
+    padding: 10px;
+    display: grid;
+    grid-template-columns: 15% 15% 15% 20% 20% 18%;
+    grid-column-gap: 50px;
+}
+.about{
+    /* background-color: red; */
+}
+.about h4{
+    margin-left: 20px;
+    margin-top: 30px;
+    margin-bottom: 20px;
+}
+.about .menu ul li{
+    margin-left: 20px;
+    list-style: none;
+    margin-bottom: 10px;
+    font-weight: 500;
+}
+.about .menu ul li:hover{
+    text-decoration: underline;
+    color: white;
+}
+.about .menu ul li a{
+    text-decoration: none;
+    color: white;
+}
+.help{
+    /* background-color: green; */
+}
+.help h4{
+    margin-left: 20px;
+    margin-top: 30px;
+    margin-bottom: 20px;
+}
+.help .menu ul li{
+    margin-left: 20px;
+    list-style: none;
+    margin-bottom: 10px;
+    font-weight: 500;
+}
+.help .menu ul li:hover{
+    text-decoration: underline;
+    color: white;
+}
+.help .menu ul li a{
+    text-decoration: none;
+    color: white;
+}
+.consumerpolicy{
+    /* background-color: blue; */
+}
+.consumerpolicy h4{
+    margin-left: 20px;
+    margin-top: 30px;
+    margin-bottom: 20px;
+}
+.consumerpolicy .menu ul li{
+    margin-left: 20px;
+    list-style: none;
+    margin-bottom: 10px;
+    font-weight: 500;
+}
+.consumerpolicy .menu ul li:hover{
+    text-decoration: underline;
+    color: white;
+}
+.consumerpolicy .menu ul li a{
+    text-decoration: none;
+    color: white;
+}
+.social{
+    /* background-color: brown; */
+    /* background-color: red; */
+}
+.social h4{
+    margin-left: 20px;
+    margin-top: 30px;
+    margin-bottom: 20px;
+}
+.social .menu ul li{
+    margin-left: 20px;
+    list-style: none;
+    margin-bottom: 10px;
+    font-weight: 500;
+}
+.social .menu ul li:hover{
+    text-decoration: underline;
+    color: white;
+}
+.social .menu ul li i{
+    padding-right: 10px;
+}
+
+.social .menu ul li a{
+    text-decoration: none;
+    color: white;
+}
+.mailus{
+    /* background-color: aqua; */
+     padding-right: 20px;
+}
+.mailus h4{
+    margin-left: 20px;
+    margin-top: 30px;
+    margin-bottom: 20px;
+}
+.mailus .menu p{
+    /* margin-left: 5px; */
+    list-style: none;
+    margin-bottom: 10px;
+    font-weight: 500;
+    color: white;
+}
+.registeredoffice{
+    /* background-color: chartreuse; */
+    /* padding-right: 100px; */
+}
+.registeredoffice h4{
+    margin-left: 20px;
+    margin-top: 30px;
+    margin-bottom: 20px;
+}
+.registeredoffice .menu p{
+    margin-left: 20px;
+    /* list-style: none; */
+    margin-bottom: 10px;
+    font-weight: 500;
+    color: white;
+}
+.registeredoffice .menu a{
+    text-decoration: none;
+    color: blue;
+}
